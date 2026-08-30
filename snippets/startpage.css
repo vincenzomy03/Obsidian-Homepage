@@ -1,0 +1,175 @@
+.dashboard {
+    font-family: inherit;
+    padding-left: 25px !important;
+    padding-right: 25px !important;
+    padding-top: 20px !important;
+    background-image: url("app://local/C:/Users/vince/Desktop/Vincenzo/Altro/wallpapers/vladstudio_atlantis_docking_1920x1080.jpg");
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+}
+
+.dashboard .markdown-preview-section {
+    max-width: 100%;
+}
+
+
+.dashboard div.markdown-preview-section > div > ul > li > div.list-bullet {
+    display: none !important;
+}
+
+.dashboard.markdown-rendered.show-indentation-guide li > ul::before,
+.dashboard.markdown-rendered.show-indentation-guide li > ol::before {
+  display: none;
+}
+
+div.markdown-preview-section > div > ul.has-list-bullet > li {
+    padding-left: 0px !important;
+}
+
+.dashboard div > ul {
+    list-style: none;
+    display: flex;
+    column-gap: 50px;
+    flex-flow: row wrap;
+}
+
+.dashboard div > ul > li {
+    min-width: 250px;
+    width: 15%;
+}
+
+.dashboard ul.dataview {
+    row-gap: 0px !important;
+    list-style-type: disc !important;
+}
+
+/* === BARRA DI RICERCA === */
+.custom-search-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 40px;
+    margin-top: 20px;
+}
+
+.custom-search-input {
+    width: 80%;
+    max-width: 600px;
+    padding: 12px 20px;
+    font-size: 1.1em;
+    border-radius: 8px;
+    border: 1px solid var(--background-modifier-border);
+    background-color: var(--background-secondary);
+    color: var(--text-normal);
+}
+
+.custom-search-input:focus {
+    outline: none;
+    border-color: var(--interactive-accent);
+}
+
+/* === FILE RECENTI === */
+.recent-files-title {
+    text-align: center;
+    margin-bottom: 20px;
+    font-family: var(--font-monospace);
+}
+
+.recent-files-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    margin-bottom: 30px;
+}
+
+.recent-file-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 90px; 
+    text-decoration: none !important;
+    color: var(--text-normal);
+    transition: transform 0.1s ease-in-out;
+    background: transparent;
+}
+
+.recent-file-card:hover {
+    transform: scale(1.05);
+    color: var(--text-accent);
+}
+
+.recent-file-icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 32px;
+    height: 32px;
+    margin-bottom: 8px;
+}
+
+.recent-file-icon svg {
+    width: 100%;
+    height: 100%;
+    stroke-width: 1.5px;
+}
+
+.recent-file-name {
+    font-size: 0.85em;
+    text-align: center;
+    word-wrap: break-word;
+    line-height: 1.2;
+    font-family: var(--font-monospace);
+}
+
+/* Rende il titolo invisibile mantenendone l'ingombro spaziale */
+.dashboard .inline-title {
+    visibility: hidden !important;
+    user-select: none !important;
+}
+
+
+/* === DIMENSIONI OROLOGIO E DATA (SIMPLE BANNER) === */
+
+/* Ingrandisce l'orario (primo span) */
+.simple-banner .date-time time span:first-child {
+    font-size: 5em !important; 
+    line-height: 1.1 !important;
+}
+
+/* Ingrandisce la data (ultimo span) */
+.simple-banner .date-time time span:last-child {
+    font-size: 1.5em !important; 
+    margin-top: 10px !important;
+    display: block !important;
+}
+
+/* Aggiunge spazio tra i file recenti e Note Contributions */
+.recent-files-container,
+div[data-type="search-bar"] {
+    margin-bottom: 50px !important;
+}
+
+
+/* === RIQUADRI COERENTI: FILE RECENTI + CONTRIBUTION GRAPH === */
+.recent-files-container,
+div[data-type="search-bar"],
+.block-language-contributionGraph {
+    border: 1px solid var(--background-modifier-border);
+    border-radius: 10px;
+    padding: 14px;
+    background-color: rgba(var(--background-primary-rgb), 0.55);
+}
+
+/* === RIQUADRO FILE RECENTI (Home Tab plugin) === */
+.home-tab-recent-files-container {
+    border: 1px solid var(--background-modifier-border) !important;
+    border-radius: 10px !important;
+    padding: 14px !important;
+    background-color: rgba(var(--background-primary-rgb), 0.55) !important;
+    width: 100% !important;       /* larghezza: regola in %, px, o rem */
+    margin-top: 25px !important;  /* spazio sopra, per staccarlo dalla search bar */
+    margin-bottom: 25px !important; /* spazio sotto */
+    max-height: 300px !important; /* altezza massima, se vuoi limitarla */
+    overflow-y: auto !important;  /* scroll se il contenuto supera max-height */
+}
