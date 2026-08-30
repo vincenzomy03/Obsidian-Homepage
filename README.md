@@ -17,12 +17,12 @@ A customizable, widget-based homepage for Obsidian — built for tracking exams,
 
 | Plugin | Purpose |
 |---|---|
-| [Kanban](https://github.com/mgmeyers/obsidian-kanban) | Creates markdown-backed Kanban boards for task and project management |
-| [Dataview](https://github.com/blacksmithgu/obsidian-dataview) | Query and render data from notes using DQL or JavaScript, powering dynamic widgets like exam deadlines and grade averages |
-| [Home Tab](https://github.com/olrenso/obsidian-home-tab) | Displays a customizable recent files grid on the homepage |
-| [Homepage](https://github.com/mirnovov/obsidian-homepage) | Automatically opens a chosen note as the startup page of the vault |
-| [Simple Banner](https://github.com/danieltomasz/obsidian-simple-banner) | Adds a banner image and enlarged clock/date display at the top of a note |
-| [Contribution Graph](https://github.com/vran-dev/obsidian-tracker) | Renders a GitHub-style heatmap showing note activity over time |
+| Kanban | Creates markdown-backed Kanban boards for task and project management |
+| Dataview | Query and render data from notes using DQL or JavaScript, powering dynamic widgets like exam deadlines and grade averages |
+| Home Tab | Displays a customizable recent files grid on the homepage |
+| Homepage | Automatically opens a chosen note as the startup page of the vault |
+| Simple Banner | Adds a banner image and enlarged clock/date display at the top of a note |
+| Contribution Graph | Renders a GitHub-style heatmap showing note activity over time |
 
 ## Setup
 
