@@ -53,7 +53,7 @@ banner: "[[your_banner_image.png]]"
 
 ### 4. Enable the CSS snippet
 
-1. Copy [`startpage.css`](./startpage.css) into your vault's `.obsidian/snippets/` folder (create the folder if it doesn't exist).
+1. Copy [`startpage.css`](snippets\startpage.css) into your vault's `.obsidian/snippets/` folder (create the folder if it doesn't exist).
 2. Go to **Settings → Appearance → CSS snippets**.
 3. Click the refresh icon if the snippet doesn't appear.
 4. Toggle it **on**.
